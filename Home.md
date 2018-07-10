@@ -9,7 +9,7 @@ docker-compose.yml
 
 ```
 version: "2.1"
-services
+services:
   smtp:
     image: mailhog/mailhog
     command: ["-smtp-bind-addr", "0.0.0.0:25"]
